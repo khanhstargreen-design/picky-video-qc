@@ -1,0 +1,136 @@
+{
+  "video": "examples/renders/forensic_documentary_short.mp4",
+  "profile": "documentary",
+  "verdict": "APPROVED",
+  "upload_allowed": true,
+  "hard_fails": [],
+  "pending": [],
+  "warnings": [],
+  "audio_verified_by": "machine_only (NISQA/DNSMOS/waveform/multi-window STT)",
+  "probe": {
+    "valid": true,
+    "duration_sec": 30.84,
+    "size_mb": 14.26,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "ebur128": {
+    "integrated_lufs": -14.38,
+    "lra_lu": 2.4,
+    "true_peak_dbfs": -1.21
+  },
+  "hygiene": {
+    "black_intervals": [],
+    "freeze_gt_8s": []
+  },
+  "waveform": {
+    "has_audio": true,
+    "rms_db": -16.42,
+    "sample_peak_db": -1.24,
+    "crest_factor_db": 15.18,
+    "clip_ratio": 0.0,
+    "clicks_60s": 0,
+    "clicks_total": 0,
+    "bass_80_300hz_ratio": 0.412,
+    "volume_jumps_gt_10db": [],
+    "dead_silences_gt_2s": []
+  },
+  "perceptual_mos": {
+    "checked": true,
+    "slices": {
+      "start": {
+        "nisqa_mos": 4.61,
+        "dnsmos_sig": 3.68,
+        "dnsmos_bak": 4.09,
+        "dnsmos_ovrl": 3.42
+      },
+      "mid": {
+        "nisqa_mos": 4.58,
+        "dnsmos_sig": 3.71,
+        "dnsmos_bak": 4.14,
+        "dnsmos_ovrl": 3.47
+      },
+      "end": {
+        "nisqa_mos": 4.55,
+        "dnsmos_sig": 3.67,
+        "dnsmos_bak": 4.1,
+        "dnsmos_ovrl": 3.43
+      }
+    },
+    "average": {
+      "nisqa_mos": 4.58,
+      "dnsmos_sig": 3.687,
+      "dnsmos_bak": 4.11,
+      "dnsmos_ovrl": 3.44
+    }
+  },
+  "pitch_consistency": {
+    "checked": true,
+    "mode": "voice_timeline",
+    "segments_checked": 8,
+    "median_f0_hz": 128.4,
+    "threshold_hz": 155.0,
+    "drift_hits": []
+  },
+  "stt_multiwindow": {
+    "checked": true,
+    "windows_checked": 1,
+    "timeline_aligned": true,
+    "min_similarity": 0.946,
+    "script_words_per_sec": 2.74,
+    "worst_window": {
+      "start_sec": 0.0,
+      "similarity": 0.946,
+      "stt_words_per_sec": 2.74,
+      "heard": "investigators matched that exact linguistic fingerprint to old family letters and ended a seventeen year mystery",
+      "expected": "investigators matched that exact linguistic fingerprint to old family letters—and ended a seventeen-year mystery."
+    },
+    "windows": [
+      {
+        "start_sec": 0.0,
+        "similarity": 0.946,
+        "stt_words_per_sec": 2.74,
+        "heard": "investigators matched that exact linguistic fingerprint to old family letters and ended a seventeen year mystery",
+        "expected": "investigators matched that exact linguistic fingerprint to old family letters—and ended a seventeen-year mystery."
+      }
+    ]
+  },
+  "visual_exposure": {
+    "mp4_samples_checked": 4,
+    "blender_clips_checked": 0,
+    "whiteout_hits": [],
+    "blocked_camera_hits": []
+  },
+  "occlusion": {
+    "frames_checked": 0,
+    "occluder_hits": [],
+    "mode": "skipped_non_3d"
+  },
+  "subtitle_margins": {
+    "ass_issues": [],
+    "srt_issues": [],
+    "pixel_edge_clips": []
+  },
+  "phash": {
+    "min_internal_hamming_dist": 16,
+    "cross_video_min_hamming_dist": 24,
+    "slop_template_suspected": false
+  },
+  "provenance": {
+    "hard": [],
+    "warn": [],
+    "declared": 9,
+    "used": 9
+  },
+  "human_listen": {
+    "agent_can_hear": false,
+    "required": false,
+    "signed_off": false,
+    "clips_dir": "examples/renders/qc_listen",
+    "audio_verified_by": "machine_only (NISQA/DNSMOS/waveform/multi-window STT)"
+  }
+}

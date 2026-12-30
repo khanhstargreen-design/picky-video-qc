@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+qc_listen/
+qc_semantic/
+*.wav
+*.mp4
+*.mov
+*.mkv
+
+LAUNCH_POSTS.md
